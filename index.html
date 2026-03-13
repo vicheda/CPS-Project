@@ -1,0 +1,64 @@
+<!-- index.html -->
+<!-- Forest Ecosystem Model -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forest Ecosystem Model</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- main container -->
+    <main class="container">
+        <p class="standard-badge">MS-LS2-3 8th Grade Science</p>
+        <h1>Forest Ecosystem Sort</h1>
+        <p class="subtitle">Drag each item into the best category, then click Check My Model.</p>
+        <!-- Draggable items container -->
+        <section class="panel" aria-label="Draggable ecosystem items">
+            <h2>Ecosystem Elements</h2>
+            <p class="hint">Items to place: Sun, Tree, Grass, Rabbit, Fox, Hawk, Mushroom</p>
+            <div class="item-bank" id="itemBank">
+                <button class="draggable" draggable="true" data-item="Sun">Sun</button>
+                <button class="draggable" draggable="true" data-item="Tree">Tree</button>
+                <button class="draggable" draggable="true" data-item="Grass">Grass</button>
+                <button class="draggable" draggable="true" data-item="Rabbit">Rabbit</button>
+                <button class="draggable" draggable="true" data-item="Fox">Fox</button>
+                <button class="draggable" draggable="true" data-item="Hawk">Hawk</button>
+                <button class="draggable" draggable="true" data-item="Mushroom">Mushroom</button>
+            </div>
+        </section>
+        <!-- Category drop zones -->
+        <section class="drop-grid" aria-label="Category drop zones">
+            <div class="drop-zone" data-category="Producers" tabindex="0">
+                <h3>Producers</h3>
+                <p class="definition">Get energy from the sun.</p>
+            </div>
+
+            <div class="drop-zone" data-category="Primary Consumers" tabindex="0">
+                <h3>Primary Consumers</h3>
+                <p class="definition">Eat producers.</p>
+            </div>
+
+            <div class="drop-zone" data-category="Secondary Consumers" tabindex="0">
+                <h3>Secondary Consumers</h3>
+                <p class="definition">Eat other consumers.</p>
+            </div>
+            
+            <div class="drop-zone" data-category="Decomposers" tabindex="0">
+                <h3>Decomposers</h3>
+                <p class="definition">Break down dead organic matter.</p>
+            </div>
+        </section>
+        <!-- Model controls -->
+        <section class="controls" aria-label="Model controls">
+            <button id="checkBtn" class="primary">Check My Model</button>
+            <button id="resetBtn" class="secondary">Reset</button>
+            <p id="result" role="status" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>
